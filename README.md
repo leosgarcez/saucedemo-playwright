@@ -34,6 +34,24 @@ $env:SAUCE_USERNAME="standard_user"; $env:SAUCE_PASSWORD="secret_sauce"; npx pla
 - Customer journey: login, add to cart, check the badge and cart, remove, confirm the cart is empty.
 - Negative case: login with an invalid password.
 
+## Traceability
+Each requirement maps to the `test.step` with the same number in TC01.
+
+| Step | Requirement |
+|---|---|
+| 01 | Open the website |
+| 02 | Log in |
+| 03 | Products page is displayed |
+| 04 | Find a product by name |
+| 05 | Add it to the cart |
+| 06 | Cart counter is correct |
+| 07 | Open the cart |
+| 08 | Correct product is in the cart |
+| 09 | Remove the product |
+| 10 | Cart is empty |
+
+TC02 covers the optional invalid login scenario.
+
 Screenshots and traces are kept in `test-results/` when a test fails.
 
 ## Design decisions
